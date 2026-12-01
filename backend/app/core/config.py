@@ -10,7 +10,10 @@ class Settings(BaseSettings):
     JWT_SECRET_KEY: SecretStr | None = Field(default=None, min_length=32)
     COOKIE_SECURE: bool = True
     COOKIE_SAMESITE: Literal["lax", "strict", "none"] = "lax"
-    CORS_ORIGINS: str = "http://localhost:5173,http://127.0.0.1:5173"
+    CORS_ORIGINS: str = (
+        "http://localhost:5173,http://127.0.0.1:5173,"
+        "https://oceanos-9a0knrvhe-sidd2465.vercel.app"
+    )
 
     model_config = SettingsConfigDict(
         env_file=".env",
