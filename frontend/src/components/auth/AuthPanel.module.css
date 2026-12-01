@@ -1,0 +1,79 @@
+.panel {
+  position: relative;
+  width: min(100%, 460px);
+  padding: 2rem 2rem 1.75rem;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(177, 225, 222, 0.18);
+  background: linear-gradient(165deg, rgba(24, 52, 72, 0.62), rgba(13, 34, 51, 0.55));
+  backdrop-filter: blur(18px);
+  box-shadow:
+    0 24px 60px rgba(2, 10, 18, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  animation: panelIn 500ms ease both;
+}
+
+.brandBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.logo {
+  width: 2.7rem;
+  height: 2.7rem;
+  border-radius: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #7ef0d0;
+  background: radial-gradient(circle at 30% 30%, rgba(126, 240, 208, 0.22), rgba(126, 240, 208, 0.05));
+  border: 1px solid rgba(126, 240, 208, 0.2);
+  margin-bottom: 0.85rem;
+}
+
+.logo svg {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+.brandName {
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #eaf8ff;
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.demoBadge {
+  margin-top: 0.55rem;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.28rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #b9f3e6;
+  border: 1px solid rgba(126, 240, 208, 0.22);
+  background: rgba(69, 174, 154, 0.12);
+}
+
+@keyframes panelIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .panel {
+    padding: 1.4rem 1.1rem 1.25rem;
+    border-radius: 1.2rem;
+  }
+}

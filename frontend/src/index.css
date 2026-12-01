@@ -1,0 +1,75 @@
+:root {
+  --bg-deep: #040d18;
+  --bg-navy: #071926;
+  --panel-bg: rgba(18, 44, 63, 0.58);
+  --panel-border: rgba(177, 225, 222, 0.16);
+  --panel-border-strong: rgba(177, 225, 222, 0.24);
+  --text-primary: #eaf8ff;
+  --text-muted: rgba(223, 242, 248, 0.72);
+  --text-faint: rgba(223, 242, 248, 0.45);
+  --accent: #55e3c2;
+  --accent-strong: #2fb3a4;
+  --accent-soft: rgba(85, 227, 194, 0.16);
+  --danger: #ff8a8a;
+
+  font-family: 'Inter', 'Avenir Next', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-primary);
+  background-color: var(--bg-deep);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(32, 111, 132, 0.18), transparent 30%),
+    radial-gradient(circle at 85% 80%, rgba(31, 118, 126, 0.16), transparent 35%),
+    linear-gradient(160deg, #061522 0%, #040d18 100%);
+  color: var(--text-primary);
+}
+
+body:has(.dashboard-shell) {
+  background: #04121d;
+  overflow-x: hidden;
+}
+
+.auth-route-loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #061522;
+  color: #c9e8e8;
+  font-size: 14px;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(85, 227, 194, 0.28);
+  color: #f4fbff;
+}

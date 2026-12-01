@@ -1,0 +1,78 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.inputWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  position: absolute;
+  left: 0.95rem;
+  display: inline-flex;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.icon svg {
+  width: 1.1rem;
+  height: 1.1rem;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid var(--panel-border);
+  background: rgba(8, 22, 38, 0.35);
+  color: var(--text-primary);
+  border-radius: 0.9rem;
+  padding: 0.85rem 1rem;
+  font: inherit;
+  transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.withIcon {
+  padding-left: 2.75rem;
+}
+
+.input::placeholder {
+  color: var(--text-faint);
+}
+
+.input:hover {
+  border-color: rgba(126, 227, 209, 0.35);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(85, 227, 194, 0.18);
+  background: rgba(8, 22, 38, 0.5);
+}
+
+.inputError {
+  border-color: rgba(255, 138, 138, 0.7);
+}
+
+.inputError:focus {
+  box-shadow: 0 0 0 3px rgba(255, 138, 138, 0.15);
+}
+
+.error {
+  font-size: 0.82rem;
+  color: #ffb0b0;
+}
+
+.hint {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
